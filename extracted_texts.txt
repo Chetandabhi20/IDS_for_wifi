@@ -1,0 +1,198 @@
+--- FILE: CE\2_Certi_CE.docx ---
+CERTIFICATECERTIFICATE
+CERTIFICATE
+CERTIFICATE
+This is to certify that the report entitled “Project title” is a bonafied work carried out by Student name (student ID) under the guidance and supervision of Prof./Dr. Name of Internal Guide for the subject SOFTWARE GROUP PROJECT CEUP201 of 4th Semester of Bachelor of Technology in Computer Engineering at Devang Patel Institute of Advance Technology and Research (DEPSTAR), Faculty of Technology & Engineering (FTE) – CHARUSAT, Gujarat.
+To the best of my knowledge and belief, this work embodies the work of candidate himself, has duly been completed, and fulfills the requirement of the ordinance relating to the B.Tech. Degree of the University and is up to the standard in respect of content, presentation and language for being referred to the examiner.
+Under the supervision of,
+Prof./Dr. Name of Internal Guide
+Designation
+Dept. of <Internal Guide>
+DEPSTAR, CHARUSAT-Changa. 
+Dr. Chirag Patel
+Head of Department,
+Dept. of Computer Engineering, DEPSTAR, CHARUSAT-Changa.
+Devang Patel Institute of Advance Technology and Research (DEPSTAR)
+Faculty of Technology & Engineering, CHARUSAT
+At: Changa, Ta. Petlad, Dist. Anand, PIN: 388 421. Gujarat
+
+--- FILE: CE\3_Candidate declaration (1).docx ---
+DECLARATION BY THE CANDIDATE/CANDIDATES 
+We/I hereby declare that the project report entitled “Project title” submitted by us/me to Devang Patel Institute of Advance Technology and Research (DEPSTAR), Changa in partial fulfilment of the requirements for the award of the degree of B.Tech Computer Engineering, from the Computer Engineering, DEPSTAR, FTE is a record of bonafide CEUP201 SOFTWARE GROUP PROJECT carried out by us/me under the guidance of Name of internal guide. We/I further declare that the work carried out and documented in this project report has not been submitted anywhere else either in part or in full and it is the original work, for the award of any other degree or diploma in this institute or any other institute or university.
+Signature of the candidate
+(Name of the candidate1-Id number)
+Signature of the candidate
+(Name of the candidate2-Id number)
+This is to certify that the above statement made by the candidate is correct to the best of my knowledge. 
+
+--- FILE: CE\4_Project Report Guidlines.docx ---
+Abstract
+A brief summary of the project, including objectives, problem statement, solution provided, and the technologies used.
+Table of Contents
+1. Introduction
+Background of the Project
+Problem Definition
+Motivation for the Project
+Objectives and Scope of the Project
+2. Literature Review
+Research and existing solutions in the domain (related work or references)
+Comparative analysis of existing platforms, apps, or websites (if applicable)
+Explain how your project differs from or builds upon existing work.
+3. System Analysis
+Functional Requirements
+Non-Functional Requirements
+4. Technology Stack
+List of languages, frameworks, and tools used (e.g., React, Django, Android Studio, etc.)
+Explanation of why these tools were selected
+5. System Design
+Use Case Diagram: Defining user roles and interactions.
+Architecture Diagram: Outline of system components.
+Database Design: ER diagram and data flow if applicable.
+UI/UX Design: Wireframes or prototypes.
+Modules/Components Overview
+Features Developed
+6. Testing
+Types of testing performed (Unit, Integration, System Testing)
+Tools used for testing (if any)
+Test Cases and Results
+7. Results
+Screenshots of the final product (web/mobile app)
+Explanation of functionality achieved
+Performance benchmarks (if any)
+8. Challenges Faced
+Development challenges encountered
+Solutions or workarounds used
+9. Conclusion and Future Scope
+Summary of the project achievements
+Potential areas for improvement or future features
+References
+Citations for any external resources used during the project.
+Appendices (if any)
+Additional diagrams, charts, or documents related to the project.
+Problem statement approval form
+
+--- FILE: CE\General Guidelines.docx ---
+GUIDELINES FOR PROJECT REPORT
+Following are the guidelines for the preparation of 3rd Semester Report.
+PAPER: Use A4 Paper.
+MARGINS: Margins for pages including the regular text should be as below:
+Left     :   1.25 Inches
+Right   :   1.0 Inches
+Top      :   1.0 Inch
+Bottom:   1.0 Inch
+Sequence of Content: The following should be the order of contents for the report. This order should be 
+COVER PAGE 
+CANDIDATE CERTIFICATE (IF THERE ARE MORE THAN ONE STUDENT IN ONE GROUP THEN, ONE CERTIFICATE PAGE FOR EACH STUDENT)
+CANDIDATE’S DECLARATION 
+TABLE OF CONTENTS (FORMAT GIVEN IN NEXT PAGE)
+ABSTRACT
+INTRODUCTION
+LITERATURE REVIEW
+SYSTEM ANALYSIS
+TECHNOLOGY STACK
+SYSTEM DESIGN
+TESTING
+RESULTS
+CHALLENGES FACED
+CONCLUSION AND FUTURE SCOPE
+REFERENCES
+APPENDICES (IF ANY)
+FOLLOWING MUST BE STRICTLY FOLLOWED
+TOP-LEFT CORNER                  : contains the project id of the student
+BOTTOM-LEFT CORNER          : contains “DEPSTAR”
+BOTTOM-CENTER: Page number
+BOTTOM- RIGHT CORNER      :  Department of Computer Science & Engineering
+PREPARATION OF CHAPTERS
+Color:  All the text including Tables should be Black prints. However, Graphs and Figures can have color prints.
+Font : 
+Chapter Headings      : Times New Roman 16pts, bold print all capitals
+Section Headings        : Times New Roman 14 pts, bold print all capitals
+Subsection Headings  : Times  New Roman 12 pts, bold print leading capitals (only first letter in each word should be capital
+Regular Text               : Times New Roman 12 pts, normal prints, keep it JUSTIFY
+Special Text                 : Times New Roman Italics 12 pts (for foot notes, symbols, quotes, Mathematical notations….)
+SPACING/ALIGNMENT
+Use 1.5 spacing between lines of regular text
+Use double spacing between :
+Paragraphs
+Chapter title and section Heading
+Section heading and paragraphs
+Use double spacing between :
+Table Title and Table
+Figure Title and Figure
+Use single spacing between text corresponding to bullets, listing and quotes in the main body of text.
+All paragraphs in the report are to be fully justified from the first line to the last line and should start from left without any hyphenation/indent. Text corresponding to bullets, listings and quotes in the main body of text should be indented.
+SECTION/SUBSECTION NUMBERING
+As per given format
+EQUATIONS/FORMULAS
+Numbering for equation if necessary, should be done in the following format:
+(Chapter number. Section number. Equation serial number)
+Example:
+FIGURES:
+Figures should follow immediately after/on immediate next page after they are referred to for the first time in the text. Figure headings should be given at the bottom of the figure. All the figures in landscape format must be placed in such a way that their top portions are to the left side of the page. However, numbering should be at the bottom of the report for landscape page (similar to the next page). All figures are to be central aligned on the page.
+Format for Figure Heading:
+Fig. <blank> Chapter number. Serial number <3 blanks> Figure title (center aligned, leading caps)
+Example:    
+Fig 6.13 Typical Component Event
+DIAGRAMS:
+Diagrams larger than A4 size are not encouraged. If larger sizes are absolutely necessary, they should be folded to A4 size.  Each drawing is to be numbered and referred to as Figures only. Diagram title should be similar to figure titles.
+TABLES:
+Tables should follow immediately after/on immediate next page after they are referred to for the first time in the text. Table heading should be given at the top of the table. All the tables in landscape format must be placed in such a way that their top portions are to the left side of the page. However, numbering should be at the bottom of the report for landscape page. All tables are to be central aligned on the page.
+Format for Table heading:
+Table <blank> Chapter number. Serial number <3 blanks> Table Title (center aligned, leading caps)
+Example:
+Table 6.13 Comparison of methods
+REFERENCES
+All the references cited inside the text should be documented under the heading “REFERENCES”. All the references must be informative (It should give at least one paragraph description of the book/material referred).
+USE IEEE Style for refernces
+Example:
+IEEE book citation format
+Author initial. Last name, Book Title. City (and state if in US), Country: Publisher, Year.
+IEEE reference
+B. Rieder, Engines of Order: A Mechanology of Algorithmic Techniques. Amsterdam, Netherlands: Amsterdam Univ. Press, 2020.
+IEEE journal article citation format
+Author initial. Last name, “Article title,” Journal Name, vol. Volume, no. Number, pp. Page range, Month Year, DOI.
+IEEE reference
+I. Boglaev, “A numerical method for solving nonlinear integro-differential equations of Fredholm type,” J. Comput. Math., vol. 34, no. 3, pp. 262–284, May 2016, doi: 10.4208/jcm.1512-m2015-0241.
+IEEE website citation format
+Author initial. Last name. “Page title.” Website Name. URL (accessed Month Day, Year).
+IEEE reference
+M. McGrath. “Climate change: ‘Sand battery’ could solve green energy’s big problem.” BBC News. https://www.bbc.com/news/science-environment-61996520 (accessed Jul. 5, 2022).
+Note : Arrange references in alphabetical order and number them in that order.
+BINDING :
+The report should be spiral.
+
+--- FILE: CE\SAMPLE Project report Format.docx ---
+ABSTRACT
+(around 0.5 PAGE)
+An abstract is a summary of a report in a single paragraph up to a maximum of 250 words. An abstract should be self-contained, and it should not refer to sections, figures, tables, equations, or references. An abstract typically consists of sentences describing the following four parts: (1) introduction (background and purpose of the project), (2) methods, (3) results and analysis, and (4) conclusions. The distribution of these four parts of the abstract should reflect the relative proportion of these parts in the report itself. An abstract starts with a few sentences describing the project’s general field, comprehensive background and context, the main purpose of the project; and the problem statement. A few sentences describe the methods, experiments, and implementation of the project. A few sentences describe the main results achieved and their significance. The final part of the abstract describes the conclusions and the implications of the results to the relevant field. 
+CHAPTER 1: INTRODUCTION
+(around 1 PAGE)
+Introductions are written in the following parts: 
+• A brief description of the investigated problem. 
+• A summary of the scope and context of the project, i.e., what is the background of the topic/problem/application/system/algorithm/experiment/research question/hypothesis/etc. under investigation/implementation/development [whichever is applicable to your project]. 
+• The aims, objectives and motivation of the project. 
+• A description of the problem and the methodological approach adopted to solve the problem. 
+• A summary of the most significant outcomes and their interpretations. 
+Sample Section Heading: topic 1
+Sample SUB- Section Heading: Topic 1.1
+SIMILARLY ADD REMAINING CHAPTERS AS PER YOUR PROJECTS
+
+--- FILE: CE\Table of Contents.docx ---
+Table of Contents
+ABSTRACT2
+CHAPTER 1: INTRODUCTION3
+Sample Section Heading: topic 13
+Sample SUB- Section Heading: Topic 1.13
+CHAPTER 2: LITERATURE REVIEW55
+Sample Section Heading: topic 24
+Sample SUB- Section Heading: Topic 2.14
+CHAPTER 3: SYSTEM ANALYSIS18
+CHAPTER 4: TECHNOLOGY STACK6
+CHAPTER 5: SYSTEM DESIGN7
+CHAPTER 6: TESTING9
+CHAPTER 7: RESULTS10
+CHAPTER 8: CHALLENGES FACED11
+CHAPTER 9: CONCLUSION AND FUTURE SCOPE11
+REFERENCES12
+APPENDICES(IF ANY)12
+

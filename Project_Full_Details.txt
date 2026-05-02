@@ -1,0 +1,127 @@
+================================================================================
+          WI-FI INTRUSION DETECTION SYSTEM (IDS) - MARK 2
+                   COMPREHENSIVE PROJECT DETAILS
+================================================================================
+
+--------------------------------------------------------------------------------
+1. PROJECT OVERVIEW & GOAL
+--------------------------------------------------------------------------------
+The Wi-Fi IDS is a lightweight, low-cost network security appliance. 
+Its primary goal is to monitor local Wi-Fi frequencies for suspicious activity—specifically 
+identifying Wi-Fi Deauthentication (Deauth) attacks in real time without connecting 
+to a router. It captures packets, logs them to a database, and provides a real-time web 
+dashboard for administrators to visualize the network environment.
+
+--------------------------------------------------------------------------------
+2. HARDWARE & FIRMWARE (THE SENSOR)
+--------------------------------------------------------------------------------
+Supported Microcontrollers:
+- ESP32-S3 (Primary)
+- ESP8266 (Testing/Legacy phase)
+
+Firmware Details (Arduino C++):
+- Promiscuous Mode: The Wi-Fi chip is set to promiscuous mode, allowing it to 
+  "eavesdrop" on all floating Wi-Fi frames in the air, not just frames meant for it.
+- Channel Hopping: Wi-Fi routers operate on different channels. To monitor everything, 
+  the ESP hops through Channels 1 to 13 (2.4GHz) every 800 milliseconds (non-blocking).
+- Filtering: To manage memory and respect data privacy, the firmware DROPS all Data 
+  frames (web traffic, passwords, etc.). It ONLY captures "Management" frames 
+  (the frames that control Wi-Fi connections).
+- Serial Output: The ESP formats the captured frame data and streams it over the 
+  USB Serial connection at a speed of 115200 baud.
+
+--------------------------------------------------------------------------------
+3. WHAT EXACTLY IS CAPTURED? (802.11 MANAGEMENT FRAMES)
+--------------------------------------------------------------------------------
+The system specifically looks for three types of frames:
+1. Association (ASSOC): A device asking to join a Wi-Fi network.
+2. Disassociation (DISAS): A device politely leaving a Wi-Fi network.
+3. Deauthentication (DEAUTH): A "kick/disconnect" command. Attackers forge these 
+   packets to force a device off a network.
+
+Fields extracted from every frame:
+- Event Type (ASSOC/DISAS/DEAUTH)
+- Source MAC Address (Who sent the frame)
+- Destination MAC Address (Who the frame is meant for)
+- RSSI (Signal strength in dBm)
+- Channel (1-13)
+
+--------------------------------------------------------------------------------
+4. SOFTWARE BACKEND (PYTHON)
+--------------------------------------------------------------------------------
+The backend is split into two logical pieces, usually running via `wifi_ids.py` and `app.py`.
+
+A) Data Processing & Attack Detection (`wifi_ids.py`)
+- Serial Reader: Uses the `PySerial` library to constantly read the 115200 baud 
+  stream from the ESP microcontroller.
+- Attack Detection Logic: 
+  It maintains a 1-second sliding window of events in memory.
+  If it detects 5 or more DEAUTH frames from the SAME Source MAC to the SAME 
+  Destination MAC within 1 second, it triggers an "ATTACK" alert.
+- Database Writer: Automatically inserts all valid frames and recognized attacks 
+  into the SQLite database (`wifi_ids_events.db`).
+
+B) Web Server (`app.py`)
+- Framework: Uses Flask (a lightweight Python web framework).
+- API Endpoints:
+  * GET `/api/stats` : Returns total counts of all frame types.
+  * GET `/api/logs`  : Returns the latest 50 events for the scrolling table.
+  * GET `/api/chart` : Returns aggregated 24-hour frequency data for the graph.
+- Port: Runs locally on port 5000 (http://localhost:5000)
+
+--------------------------------------------------------------------------------
+5. DATABASE SCHEMA (SQLITE)
+--------------------------------------------------------------------------------
+Table Name: `events`
+Columns:
+- id (INTEGER Auto-increment)
+- timestamp (TEXT - ISO format DateTime)
+- event_type (TEXT - ASSOC, DISAS, DEAUTH, or ATTACK)
+- source_mac (TEXT)
+- dest_mac (TEXT)
+- rssi (INTEGER)
+- channel (INTEGER)
+- details (TEXT - Human readable description)
+
+SQLite is entirely file-based, making the project portable without needing to 
+install complex database engines like MySQL.
+
+--------------------------------------------------------------------------------
+6. WEB DASHBOARD (FRONTEND)
+--------------------------------------------------------------------------------
+Built with vanilla HTML, CSS, JavaScript, and Chart.js.
+- Aesthetics: Professional "Dark Hacker" theme for easier screen-reading.
+- Core Features:
+  * 5 Real-Time Stat Cards: Total Events, Attacks Detected (turns RED on attack), 
+    Associations, Disassociations, and Deauth counts.
+  * 24-Hour Graph (Chart.js): Visualizes the frequency of events over time.
+  * Live Log Table: A scrolling, color-coded table showing the most recent 50 
+    captured frames with MAC addresses and signal strength.
+- Auto-Refresh: The frontend uses JavaScript `setInterval()` to automatically 
+  poll the Flask API every 3 seconds, keeping the dashboard alive without page reloads.
+
+--------------------------------------------------------------------------------
+7. IMPORTANT LIMITATIONS TO NOTE
+--------------------------------------------------------------------------------
+1. 5GHz Blind Spot: ESP chips only have 2.4GHz radios. They cannot see or detect 
+   attacks happening on 5GHz Wi-Fi bands.
+2. Missed Packets due to Channel Hopping: If the ESP is listening to Channel 1, 
+   but an attack happens on Channel 6, it will miss it until it hops over to Channel 6.
+3. Not an IPS (Intrusion Prevention System): This system only DETECTS attacks. 
+   It does not actively fight back or prevent the attack from succeeding.
+
+--------------------------------------------------------------------------------
+8. PROJECT DIRECTORY STRUCTURE EXPLAINED
+--------------------------------------------------------------------------------
+`app.py`            - Starts the Flask Web Server.
+`wifi_ids.py`       - Starts the Sniffer processor, Attack Detection, and DB logger.
+`firmware/`         - Contains the C++ .ino scripts to upload to the ESP chips.
+`templates/`        - Contains `index.html` (the dashboard UI).
+`data/`             - Holds the SQLite database file and raw text logs.
+`tools/`            - Helper scripts like `simulate_esp32.py` (which fakes an ESP 
+                      connection to test the backend without hardware).
+`CE/`               - College documentation templates and formats.
+
+================================================================================
+                   END OF COMPREHENSIVE PROJECT DETAILS
+================================================================================
